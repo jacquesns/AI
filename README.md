@@ -4,7 +4,7 @@ AI Repository projects
 
 Mission 1: Make a simple agent 
 
-
+Confluence documentation: https://galaxhub.atlassian.net/wiki/spaces/AI/
 
 
 
